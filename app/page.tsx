@@ -1,4 +1,4 @@
-import { RecipeCard } from "./components/RecipeCard";
+import { RecipeGrid } from "./components/RecipeGrid";
 import { recipes } from "./data/recipes";
 
 export default function Home() {
@@ -63,15 +63,11 @@ export default function Home() {
             </p>
           </div>
           <span className="recipe-count">
-            {recipes.length} recipes <span aria-hidden="true">✳</span>
+            Find your next favorite <span aria-hidden="true">✳</span>
           </span>
         </div>
 
-        <div className="recipe-grid">
-          {recipes.map((recipe) => (
-            <RecipeCard key={recipe.id} recipe={recipe} />
-          ))}
-        </div>
+        <RecipeGrid recipes={recipes} />
       </section>
     </main>
   );
