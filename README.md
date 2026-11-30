@@ -22,3 +22,9 @@ their matching recipe pages.
 npm run lint
 npm run build
 ```
+
+## Deploy to GitHub Pages
+
+The `polish-and-deploy` branch builds the site with the `/nextbites` base path
+and publishes the `out` directory using GitHub Actions. The live site is
+available at <https://tace-x.github.io/nextbites/>.
